@@ -198,5 +198,20 @@
     "price": 1799.99,
     "title": "Alienware Aurora Gaming PC: Intel Ultra 7 265KF, RTX 5070, 32GB DDR5, 1TB SSD $1799.99",
     "t": 1797497995.6187444
+  },
+  "sd-20548029": {
+    "price": 1499.99,
+    "title": "Cert. Refurb: MSI Crosshair A18 HX: 18\" QHD+ IPS 240Hz, Ryzen 9 8940HX, RTX 5070, 32GB DDR5, 1TB SSD $1499.99",
+    "t": 1797521954.595376
+  },
+  "sd-20547987": {
+    "price": 1399.99,
+    "title": "Cert. Refurb: MSI Crosshair 16 Max HX: 16\" QHD+ OLED 165Hz, Intel Ultra 9 290HX Plus, RTX 5070, 32GB DDR5, 1TB SSD $1399.99",
+    "t": 1797521954.5957863
+  },
+  "sd-20547957": {
+    "price": 1849.99,
+    "title": "Cert. Refurb: MSI Raider 16 Max HX (2026): 16\" QHD+ 240Hz OLED, Intel Ultra 9 290HX Plus, RTX 5070Ti, 32GB DDR5, 1TB SSD $1849.99",
+    "t": 1797521955.50003
   }
 }
