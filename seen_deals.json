@@ -1,9 +1,4 @@
 {
-  "sd-20242506": {
-    "price": 1699.99,
-    "title": "Skytech Shadow 5 Gaming PC: Intel Ultra 7 270K Plus, RTX 5070, 32GB DDR5, 1TB SSD $1699.99",
-    "t": 1793602359.572616
-  },
   "sd-20246538": {
     "price": 1600.0,
     "title": "[Micro Center] PowerSpec G536 Gaming PC: Ryzen 5 7500X3D, RTX 5070 12GB, 32GB DDR5, 1TB SSD $1600 + Free Store Pickup",
@@ -198,5 +193,10 @@
     "price": 1749.0,
     "title": "ASUS ROG G700 (2026) Gaming Desktop PC: Intel Ultra 7 265KF, RTX 5070 Prime (12GB), 32GB DDR5, 1TB SSD $1749",
     "t": 1797325331.03836
+  },
+  "sd-20547060": {
+    "price": 1799.99,
+    "title": "Alienware Aurora Gaming PC: Intel Ultra 7 265KF, RTX 5070, 32GB DDR5, 1TB SSD $1799.99",
+    "t": 1797497995.6187444
   }
 }
