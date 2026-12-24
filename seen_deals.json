@@ -1,9 +1,4 @@
 {
-  "sd-20279136": {
-    "price": 1648.52,
-    "title": "(Cert. Refurb) Acer Predator Triton 14 AI: 14.5\" 2.8K 120Hz OLED, Intel Ultra 9 288V, RTX 5070, 32GB LPDDR5, 2TB SSD $1648.52",
-    "t": 1794241670.2086515
-  },
   "sd-20290632": {
     "price": 1509.0,
     "title": "Refurb: MSI Crosshair 18 HX AI  18\" QHD Ultra 9 275HX RTX 5070 1TB SSD 32GB DDR5 Ram $1509",
@@ -203,5 +198,10 @@
     "price": 1499.0,
     "title": "$1499 | SKYTECH RTX 5070 12GB i5 14400F",
     "t": 1798048841.6292472
+  },
+  "sd-20583072": {
+    "price": 1849.99,
+    "title": "$1849.99 MSI Codex Z2 Gaming Desktop AMD Ryzen R7-8700F 32GB RAM NVIDIA GeForce RTX 5070 1TB SSD - Black",
+    "t": 1798134675.834904
   }
 }
